@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Cities: The Future of Urban Development</title>
+    <meta name="description" content="A comprehensive, university-level interactive presentation on Smart Cities — IoT, AI, Big Data, Cloud, Infrastructure, Case Studies, and the Future.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body class="dark-mode">
+
+    <!-- Particle background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Top bar -->
+    <header class="top-bar">
+        <div class="logo"><i class="fa-solid fa-city"></i> Smart<span>City</span></div>
+        <div class="top-actions">
+            <button id="themeToggle" class="tb" title="Toggle Theme"><i class="fa-solid fa-sun"></i></button>
+            <button id="notesToggle" class="tb" title="Speaker Notes"><i class="fa-solid fa-comment-dots"></i></button>
+            <button id="fullscreenBtn" class="tb" title="Fullscreen"><i class="fa-solid fa-expand"></i></button>
+        </div>
+    </header>
+
+    <!-- Progress bar -->
+    <div class="progress-track"><div class="progress-fill" id="progressBar"></div></div>
+
+    <!-- Slide stage -->
+    <main id="stage"></main>
+
+    <!-- Speaker notes -->
+    <div class="speaker-notes-panel hidden" id="notesPanel"><div id="notesContent"></div></div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <button id="prevBtn" class="nb"><i class="fa-solid fa-arrow-left"></i> Prev</button>
+        <div class="slide-dots" id="dots"></div>
+        <span id="counter" class="counter">1/33</span>
+        <button id="nextBtn" class="nb">Next <i class="fa-solid fa-arrow-right"></i></button>
+    </nav>
+
+    <script src="slides-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
